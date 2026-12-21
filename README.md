@@ -3,7 +3,7 @@
 **Product photos in, a finished landing page out.** PageFly is a multi-agent system that turns a product's name, price and images into a single-file HTML landing page, with the copy written in the shop's own language, Arabic and right to left included.
 
 [![CI](https://github.com/Chamiln17/pagefly/actions/workflows/ci.yml/badge.svg)](https://github.com/Chamiln17/pagefly/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 
 ![A landing page PageFly generated in Arabic for a ceramic coffee cup](docs/screenshot.png)
@@ -162,4 +162,4 @@ PageFly was built in 24 hours (18–19 April 2025) at Maystro Delivery's interna
 
 ## License
 
-[MIT](LICENSE). Report security problems privately as described in [SECURITY.md](SECURITY.md).
+[MITNC-1.0](LICENSE). Report security problems privately as described in [SECURITY.md](SECURITY.md).
